@@ -57,7 +57,7 @@ const jsonLd = {
       '@type': 'Organization',
       '@id': `${SITE}/#pixel61`,
       'name': 'pixel61',
-      'legalName': 'pixel61 Ltd',
+      'legalName': 'Band Me Up Ltd',
       'url': 'https://pixel61.com/',
       'description': 'Website design and development studio',
       'founder': { '@id': `${SITE}/#person` },
